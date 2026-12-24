@@ -85,7 +85,7 @@
         /* Content frame */
         .slide-body-wrap {
             position: relative; z-index: 2;
-            padding: 36px 140px 118px 140px;
+            padding: 36px 140px 124px 140px;
             height: calc(1080px - 146px);
             display: flex; flex-direction: column; justify-content: center;
         }
@@ -112,7 +112,7 @@
             position: relative; z-index: 4;
             width: 100%; height: 100%;
             display: flex; flex-direction: column; align-items: center; justify-content: center;
-            text-align: center; padding: 0 260px;
+            text-align: center; padding: 0 240px;
         }
         .cover-cd { font-size: 82px; font-weight: 900; letter-spacing: 0.03em; color: var(--white); line-height: 1; margin-top: 16px; }
         .cover-loc-row { display: flex; align-items: center; gap: 32px; margin-top: 16px; margin-bottom: 34px; }
@@ -145,7 +145,6 @@
         }
         .flat-card.accent { border-top-color: var(--aws-orange); background: rgba(255, 153, 0, 0.1); }
         .flat-card.danger { border-top-color: var(--aws-danger-accent); background: var(--aws-danger-bg); }
-        .flat-card.muted { border-top-color: rgba(255, 255, 255, 0.14); }
 
         .flat-label {
             font-family: var(--font-mono); font-size: 18px; font-weight: 700;
@@ -163,20 +162,15 @@
         }
         .callout-bar span { color: var(--aws-orange); }
 
-        .callout-sub {
-            margin-top: 14px; max-width: 1480px;
-            font-family: var(--font-mono); font-size: 20px; color: var(--text-soft);
-        }
-
         /* 4-box Architecture flow */
         .arch-row {
             display: grid;
             grid-template-columns: 260px 80px 310px 80px 390px 80px 280px;
-            align-items: center; max-width: 1480px; margin-top: 12px;
+            align-items: center; max-width: 1480px; margin-top: 20px;
         }
         .arch-box {
             background: var(--aws-surface-soft); border-radius: 12px;
-            padding: 32px 22px; text-align: center; min-height: 264px;
+            padding: 34px 22px; text-align: center; min-height: 274px;
             display: flex; flex-direction: column; align-items: center; justify-content: center;
             border-top: 5px solid rgba(255, 255, 255, 0.22);
             cursor: pointer;
@@ -199,31 +193,24 @@
         .arch-conn.is-active .c-dot { opacity: 1; animation: travel 0.9s var(--ease) infinite; }
         @keyframes travel { 0% { transform: translateX(0); opacity: 0; } 20% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(58px); opacity: 0; } }
 
-        .arch-status-line {
-            margin-top: 28px; font-family: var(--font-mono); font-size: 22px; color: var(--aws-orange);
-            display: flex; align-items: center; justify-content: space-between; max-width: 1480px;
-        }
-        .arch-hint { font-size: 17px; color: var(--text-muted); }
-
-        /* Live Demo Split with QR */
+        /* Live Demo — Minimal & Huge for Back Row */
         .demo-split {
-            display: grid; grid-template-columns: 1fr 340px; gap: 40px; align-items: center; max-width: 1480px;
+            display: grid; grid-template-columns: 1fr 400px; gap: 56px; align-items: center; max-width: 1480px; margin-top: 12px;
         }
         .url-banner {
             background: #161F2A; border-left: 6px solid var(--aws-orange);
-            border-radius: 10px; padding: 26px 32px; margin-bottom: 24px;
+            border-radius: 12px; padding: 38px 40px;
         }
-        .url-label { font-family: var(--font-mono); font-size: 16px; color: var(--aws-orange); font-weight: 700; letter-spacing: 0.08em; margin-bottom: 10px; }
         .url-link {
-            font-family: var(--font-mono); font-size: 35px; font-weight: 700; color: var(--white);
-            text-decoration: underline; text-decoration-color: var(--aws-orange); text-underline-offset: 6px;
-            word-break: break-all; display: inline-block;
+            font-family: var(--font-mono); font-size: 33px; font-weight: 700; color: var(--white);
+            text-decoration: underline; text-decoration-color: var(--aws-orange); text-underline-offset: 8px;
+            white-space: nowrap; display: inline-block; line-height: 1.3;
         }
         .url-link:hover { color: var(--aws-orange); }
 
-        .qr-card { background: #FFFFFF; border-radius: 16px; padding: 22px; text-align: center; flex-shrink: 0; }
-        .qr-card img { width: 260px; height: 260px; object-fit: contain; display: block; margin: 0 auto; }
-        .qr-label { font-family: var(--font-mono); font-size: 17px; font-weight: 700; color: var(--aws-squid); margin-top: 12px; letter-spacing: 0.03em; }
+        .qr-card { background: #FFFFFF; border-radius: 18px; padding: 26px; text-align: center; flex-shrink: 0; }
+        .qr-card img { width: 320px; height: 320px; object-fit: contain; display: block; margin: 0 auto; }
+        .qr-label { font-family: var(--font-mono); font-size: 19px; font-weight: 700; color: var(--aws-squid); margin-top: 14px; letter-spacing: 0.02em; }
 
         /* Checklist 2x3 */
         .check-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 30px; max-width: 1460px; }
@@ -233,7 +220,7 @@
         .check-t { font-size: 31px; font-weight: 700; color: var(--white); }
         .check-s { font-family: var(--font-mono); font-size: 19px; color: var(--text-soft); margin-top: 4px; }
 
-        /* Lessons Rows — extra left padding so 03 never touches corner hexagons */
+        /* Lessons Rows — extra left padding clear of corner hexagons */
         .lessons-wrap { border-top: 1px solid var(--aws-line); margin-top: 10px; max-width: 1420px; padding-left: 44px; position: relative; z-index: 4; }
         .lesson-row { display: grid; grid-template-columns: 118px 1fr; gap: 28px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--aws-line); }
         .lesson-n { font-family: var(--font-mono); font-size: 62px; font-weight: 700; color: var(--aws-orange); line-height: 1; }
@@ -254,17 +241,17 @@
         .d1 { transition-delay: 0.05s; } .d2 { transition-delay: 0.14s; } .d3 { transition-delay: 0.24s; }
         .d4 { transition-delay: 0.34s; } .d5 { transition-delay: 0.44s; }
 
-        /* Presenter Chrome — AUTO-HIDES after 3s idle */
+        /* Presenter Chrome — AUTO-HIDES after 2s idle; bottom-edge only in fullscreen */
         .progress-track { position: fixed; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255,255,255,0.12); z-index: 1200; pointer-events: none; }
         .progress-fill { height: 100%; width: 0%; background: var(--aws-orange); transition: width 0.3s var(--ease); }
         .deck-hud {
-            position: fixed; right: 20px; bottom: 14px; z-index: 1100;
+            position: fixed; right: 20px; bottom: 12px; z-index: 1100;
             display: flex; align-items: center; gap: 6px;
             background: rgba(27,37,50,0.92); border: 1px solid rgba(255,255,255,0.18);
             border-radius: 999px; padding: 5px 10px 5px 14px; font-family: var(--font-mono); font-size: 13px; color: #fff;
-            opacity: 1; transition: opacity 0.35s ease, transform 0.35s ease;
+            opacity: 1; transition: opacity 0.3s ease, transform 0.3s ease;
         }
-        .deck-hud.is-hidden { opacity: 0; transform: translateY(10px); pointer-events: none; }
+        .deck-hud.is-hidden { opacity: 0; transform: translateY(12px); pointer-events: none; }
         .hud-counter { font-weight: 700; padding-right: 10px; border-right: 1px solid rgba(255,255,255,0.18); min-width: 66px; text-align: center; }
         .hud-btn { background: transparent; border: none; color: #D6DFE8; font-family: var(--font-mono); font-size: 12px; font-weight: 600; padding: 5px 8px; border-radius: 999px; cursor: pointer; }
         .hud-btn:hover { background: rgba(255,153,0,0.2); color: var(--aws-orange); }
@@ -272,26 +259,12 @@
         .click-zone { position: fixed; top: 0; bottom: 60px; width: 14%; z-index: 900; cursor: pointer; }
         .click-zone--prev { left: 0; } .click-zone--next { right: 0; }
 
-        .notes-drawer {
-            position: fixed; left: 24px; right: 24px; bottom: 24px; max-width: 1120px; margin: 0 auto;
-            background: #161F2A; border: 1.5px solid var(--aws-orange); border-radius: 12px;
-            color: #fff; padding: 20px 24px; z-index: 1500; display: none;
-        }
-        .notes-drawer.open { display: block; }
-        .notes-head { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid var(--aws-line); font-family: var(--font-mono); font-size: 13px; flex-wrap: wrap; }
-        .notes-pill { background: var(--aws-orange); color: var(--aws-squid-deep); font-weight: 700; padding: 4px 10px; border-radius: 4px; }
-        .notes-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; font-family: var(--font-mono); font-size: 12px; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
-        .notes-btn:hover { background: var(--aws-orange); color: var(--aws-squid-deep); }
-        .notes-timer { font-size: 20px; font-weight: 700; }
-        .notes-timer.warn { color: #FBBF24; } .notes-timer.over { color: #F87171; }
-        .notes-body { font-size: 18px; line-height: 1.55; color: #E2E8F0; white-space: pre-line; }
-        .notes-next { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--aws-line); font-family: var(--font-mono); font-size: 13px; color: var(--text-muted); }
-
         .overview-overlay { position: fixed; inset: 0; background: rgba(27,37,50,0.97); z-index: 1600; padding: 36px 48px; overflow-y: auto; display: none; }
         .overview-overlay.open { display: block; }
         .overview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; max-width: 1440px; margin: 24px auto 0; }
         .ov-card { background: var(--aws-surface); border: 1.5px solid var(--aws-line); border-radius: 8px; padding: 20px; cursor: pointer; text-align: left; color: #fff; min-height: 130px; display: flex; flex-direction: column; gap: 10px; }
         .ov-card.current, .ov-card:hover { border-color: var(--aws-orange); }
+        .notes-btn { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #fff; font-family: var(--font-mono); font-size: 12px; padding: 5px 10px; border-radius: 4px; cursor: pointer; }
 
         @page { size: 1920px 1080px; margin: 0; }
         @media print {
@@ -303,7 +276,7 @@
             .c-line { stroke-dashoffset: 0 !important; stroke: var(--aws-orange) !important; }
             .c-head { opacity: 1 !important; fill: var(--aws-orange) !important; }
             .c-dot { animation: none !important; }
-            .deck-hud, .progress-track, .click-zone, .notes-drawer, .overview-overlay { display: none !important; }
+            .deck-hud, .progress-track, .click-zone, .overview-overlay { display: none !important; }
         }
         @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.15s !important; } }
     </style>
@@ -367,7 +340,7 @@
 <div class="deck-viewport">
     <main class="deck-stage" id="deckStage">
 
-        <!-- SLIDE 1: TITLE (1 min) -->
+        <!-- SLIDE 1: TITLE -->
         <section class="slide slide--cover active" data-title="Title — AWS Community Day Lahore" data-time="0:00–1:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -386,13 +359,13 @@
                     <div class="cover-avatar"><img src="mubasharghazi-pic-sessionize.png" alt="Mubashar Ghazi"></div>
                     <div class="cover-speaker">
                         <div class="cover-speaker-name">Mubashar Ghazi</div>
-                        <div class="cover-speaker-role">Software Engineer | Cloud &amp; AI | AWS Certified Cloud Practitioner</div>
+                        <div class="cover-speaker-role">Software Engineer | Cloud &amp; AI | AWS Certified · Community Builder</div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- SLIDE 2: THE PROBLEM (1.5 min) -->
+        <!-- SLIDE 2: THE PROBLEM -->
         <section class="slide" data-title="The Problem" data-time="1:00–2:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -424,7 +397,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>02 / 12</span></div>
         </section>
 
-        <!-- SLIDE 3: ARCHITECTURE (2 min — keyboard-steppable build) -->
+        <!-- SLIDE 3: ARCHITECTURE (keyboard-stepped build, zero hint/step captions) -->
         <section class="slide" data-title="Architecture — 4 Boxes" data-time="2:30–4:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -450,7 +423,7 @@
                     <div class="arch-box" data-arch-step="2">
                         <div class="arch-step">BOX 3</div>
                         <div class="arch-name">API Gateway<br>+ Lambda</div>
-                        <div class="arch-desc">Safe bridge<br>Keys stay here</div>
+                        <div class="arch-desc">IAM role,<br>no keys in code.</div>
                     </div>
                     <div class="arch-conn" data-arch-arrow="2"><svg viewBox="0 0 80 36"><line class="c-line" x1="4" y1="18" x2="64" y2="18"/><polygon class="c-head" points="62,9 78,18 62,27"/><circle class="c-dot" cx="8" cy="18" r="6"/></svg></div>
                     <div class="arch-box" data-arch-step="3">
@@ -459,15 +432,11 @@
                         <div class="arch-desc">AI answer</div>
                     </div>
                 </div>
-                <div class="arch-status-line reveal d3">
-                    <span id="archStatusText">Step 1/4: User writes an app idea</span>
-                    <span class="arch-hint">Use &rarr; / Space to step through boxes</span>
-                </div>
             </div>
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>03 / 12</span></div>
         </section>
 
-        <!-- SLIDE 4: KIRO & AMPLIFY GEN 3 (1 min) -->
+        <!-- SLIDE 4: KIRO & AMPLIFY GEN 3 -->
         <section class="slide" data-title="Kiro &amp; Amplify Gen 3" data-time="4:30–5:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -478,7 +447,7 @@
             <div class="slide-body-wrap">
                 <h2 class="slide-title reveal d1">Kiro — spec-driven development</h2>
                 <p class="slide-sub reveal d2">Write the spec first, then let the agent build.</p>
-                <div class="flat-grid-3" style="margin-top: 8px;">
+                <div class="flat-grid-3" style="margin-top: 12px;">
                     <div class="flat-card reveal d2">
                         <div class="flat-label">VIBE</div>
                         <h3 class="flat-h">Prompt &amp; iterate</h3>
@@ -495,12 +464,11 @@
                         <p class="flat-p">Recommended for new apps.<br>Gen 1 EOL: <strong>1 May 2027.</strong></p>
                     </div>
                 </div>
-                <div class="callout-bar reveal d5">General feature: <span>Git connect karo to Amplify har push par redeploy karta hai.</span></div>
             </div>
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>04 / 12</span></div>
         </section>
 
-        <!-- SLIDE 5: AMAZON BEDROCK (1.5 min) -->
+        <!-- SLIDE 5: AMAZON BEDROCK -->
         <section class="slide" data-title="Amazon Bedrock" data-time="5:30–7:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -531,7 +499,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>05 / 12</span></div>
         </section>
 
-        <!-- SLIDE 6: SECURITY (2 min — danger red wrong-way card) -->
+        <!-- SLIDE 6: SECURITY -->
         <section class="slide" data-title="Security — Wrong vs Right" data-time="7:00–9:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -550,48 +518,27 @@
                     <div class="flat-card accent reveal d3">
                         <div class="flat-label">RIGHT WAY · SAFE</div>
                         <h3 class="flat-h">Frontend &rarr; API Gateway &rarr; Lambda &rarr; Bedrock</h3>
-                        <p class="flat-p">Lambda uses an IAM execution role with least-privilege Bedrock permission — no keys in code.</p>
+                        <p class="flat-p">IAM role, no keys in code.</p>
                     </div>
                 </div>
-                <div class="callout-bar reveal d4">Ghar ki chaabi darwaze par nahi latkani — <span>keys always stay in backend.</span></div>
+                <div class="callout-bar reveal d4">Ghar ki chaabi darwaze par nahi latkani — <span>IAM role, no keys in code.</span></div>
             </div>
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>06 / 12</span></div>
         </section>
 
-        <!-- SLIDE 7: LIVE DEMO (4 min — real URL + QR code) -->
+        <!-- SLIDE 7: LIVE DEMO (strictly clean: headline, clickable URL, QR, Scan label) -->
         <section class="slide" data-title="Live Demo — Lahore Builder Assistant" data-time="9:00–13:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
             <div class="cd-header">
                 <div class="cd-lockup"><svg width="86" height="52" viewBox="0 0 100 62"><use href="#awsLogo"/></svg><span class="cd-lockup-word">COMMUNITY DAY</span></div>
-                <span class="cd-kicker">07 / LIVE DEMO · 4 MIN</span>
+                <span class="cd-kicker">07 / LIVE DEMO</span>
             </div>
             <div class="slide-body-wrap">
-                <h2 class="slide-title reveal d1">Lahore Builder Assistant</h2>
+                <h2 class="slide-title reveal d1" style="font-size: 68px; margin-bottom: 24px;">Lahore Builder Assistant</h2>
                 <div class="demo-split">
-                    <div>
-                        <div class="url-banner reveal d2">
-                            <div class="url-label">LIVE DEMO URL (CLICK OR SCAN)</div>
-                            <a class="url-link" href="https://main.d17ldwx9ty0f3p.amplifyapp.com" target="_blank" rel="noopener">https://main.d17ldwx9ty0f3p.amplifyapp.com</a>
-                        </div>
-                        <div class="flat-grid-3">
-                            <div class="flat-card accent reveal d3" style="padding:26px 24px;">
-                                <div class="flat-label">OUTPUT 01</div>
-                                <h3 class="flat-h" style="font-size:29px;">3 launch steps</h3>
-                                <p class="flat-p" style="font-size:23px;">Practical full-stack plan.</p>
-                            </div>
-                            <div class="flat-card reveal d4" style="padding:26px 24px;">
-                                <div class="flat-label">OUTPUT 02</div>
-                                <h3 class="flat-h" style="font-size:29px;">AWS services</h3>
-                                <p class="flat-p" style="font-size:23px;">Exact building blocks.</p>
-                            </div>
-                            <div class="flat-card reveal d5" style="padding:26px 24px;">
-                                <div class="flat-label">OUTPUT 03</div>
-                                <h3 class="flat-h" style="font-size:29px;">1 cost tip</h3>
-                                <p class="flat-p" style="font-size:23px;">Avoid surprise bills.</p>
-                            </div>
-                        </div>
-                        <p class="callout-sub reveal d5">Small Mistral model on Amazon Bedrock · Backup video ready</p>
+                    <div class="url-banner reveal d2">
+                        <a class="url-link" href="https://main.d17ldwx9ty0f3p.amplifyapp.com/" target="_blank" rel="noopener">https://main.d17ldwx9ty0f3p.amplifyapp.com/</a>
                     </div>
                     <div class="qr-card reveal d3">
                         <img src="demo-qr.png" alt="QR code opening Lahore Builder Assistant live demo">
@@ -602,7 +549,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>07 / 12</span></div>
         </section>
 
-        <!-- SLIDE 8: BILL SHOCK / COST SAFETY (1.5 min) -->
+        <!-- SLIDE 8: COST SAFETY -->
         <section class="slide" data-title="Cost Safety — Stop Bill Shock" data-time="13:00–14:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -634,21 +581,21 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>08 / 12</span></div>
         </section>
 
-        <!-- SLIDE 9: YOUR WEEKEND BUILD PLAN (1.5 min — alarm moved to step 02 BEFORE Bedrock) -->
+        <!-- SLIDE 9: YOUR WEEKEND BUILD PLAN (Alarm is Step 01) -->
         <section class="slide" data-title="Your Weekend Build Plan" data-time="14:30–16:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
             <div class="cd-header">
                 <div class="cd-lockup"><svg width="86" height="52" viewBox="0 0 100 62"><use href="#awsLogo"/></svg><span class="cd-lockup-word">COMMUNITY DAY</span></div>
-                <span class="cd-kicker">09 / TAKE A PHOTO</span>
+                <span class="cd-kicker">09 / BUILD PLAN</span>
             </div>
             <div class="slide-body-wrap">
                 <h2 class="slide-title reveal d1">Your weekend build plan (6 steps).</h2>
                 <div class="check-grid" style="margin-top: 14px;">
-                    <div class="check-row reveal d2"><span class="check-num">01</span><div><div class="check-t">Build simple frontend</div><div class="check-s">One page, one clear job</div></div></div>
-                    <div class="check-row accent reveal d3"><span class="check-num">02</span><div><div class="check-t">Set $1 budget alarm</div><div class="check-s">Before any Bedrock call</div></div></div>
+                    <div class="check-row accent reveal d2"><span class="check-num">01</span><div><div class="check-t">Set $1 budget alarm</div><div class="check-s">Before anything else</div></div></div>
+                    <div class="check-row reveal d3"><span class="check-num">02</span><div><div class="check-t">Build simple frontend</div><div class="check-s">One page, one clear job</div></div></div>
                     <div class="check-row reveal d4"><span class="check-num">03</span><div><div class="check-t">Host on AWS Amplify</div><div class="check-s">Get a clean live URL</div></div></div>
-                    <div class="check-row reveal d4"><span class="check-num">04</span><div><div class="check-t">Add API Gateway + Lambda</div><div class="check-s">IAM role + rate limit</div></div></div>
+                    <div class="check-row reveal d4"><span class="check-num">04</span><div><div class="check-t">Add API Gateway + Lambda</div><div class="check-s">IAM role, no keys in code.</div></div></div>
                     <div class="check-row reveal d5"><span class="check-num">05</span><div><div class="check-t">Call Amazon Bedrock</div><div class="check-s">Small Mistral model</div></div></div>
                     <div class="check-row reveal d5"><span class="check-num">06</span><div><div class="check-t">Share your live link</div><div class="check-s">Collect real feedback</div></div></div>
                 </div>
@@ -656,7 +603,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>09 / 12</span></div>
         </section>
 
-        <!-- SLIDE 10: THREE LESSONS (1.5 min — padded clear of bottom-left hexagons) -->
+        <!-- SLIDE 10: THREE LESSONS -->
         <section class="slide" data-title="Three Lessons" data-time="16:00–17:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -667,7 +614,7 @@
             <div class="slide-body-wrap">
                 <h2 class="slide-title reveal d1">Three lessons to remember.</h2>
                 <div class="lessons-wrap">
-                    <div class="lesson-row reveal d2"><span class="lesson-n">01</span><div><div class="lesson-t">Keys stay in the backend.</div><div class="lesson-p">Browser runs UI only. Lambda calls Bedrock via IAM role.</div></div></div>
+                    <div class="lesson-row reveal d2"><span class="lesson-n">01</span><div><div class="lesson-t">IAM role, no keys in code.</div><div class="lesson-p">Browser runs UI only. Lambda calls Bedrock directly.</div></div></div>
                     <div class="lesson-row reveal d3"><span class="lesson-n">02</span><div><div class="lesson-t">Alarm before going live.</div><div class="lesson-p">Set budget alerts and rate limits before calling Bedrock.</div></div></div>
                     <div class="lesson-row reveal d4"><span class="lesson-n">03</span><div><div class="lesson-t">Start small.</div><div class="lesson-p">One full-stack feature. One small model. Ship first.</div></div></div>
                 </div>
@@ -675,7 +622,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>10 / 12</span></div>
         </section>
 
-        <!-- SLIDE 11: START THIS WEEKEND (1 min — alarm BEFORE Connect Bedrock) -->
+        <!-- SLIDE 11: START THIS WEEKEND (Alarm FIRST, then deploy) -->
         <section class="slide" data-title="Start This Weekend" data-time="17:30–18:30">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -688,13 +635,13 @@
                 <div class="flat-grid-3" style="margin-top: 22px;">
                     <div class="flat-card accent reveal d2">
                         <div class="flat-label">WEEK 1</div>
-                        <h3 class="flat-h">Frontend + $1 alarm</h3>
-                        <p class="flat-p">Deploy page on Amplify.<br>Set $1 budget alarm first.</p>
+                        <h3 class="flat-h">$1 alarm + frontend</h3>
+                        <p class="flat-p">Set $1 budget alarm first.<br>Then deploy on Amplify.</p>
                     </div>
                     <div class="flat-card reveal d3">
                         <div class="flat-label">WEEK 2</div>
                         <h3 class="flat-h">Connect Bedrock</h3>
-                        <p class="flat-p">Wire API Gateway + Lambda.<br>Add rate limiting too.</p>
+                        <p class="flat-p">Wire API Gateway + Lambda.<br>IAM role, no keys in code.</p>
                     </div>
                     <div class="flat-card reveal d4">
                         <div class="flat-label">WEEK 3–4</div>
@@ -706,7 +653,7 @@
             <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>11 / 12</span></div>
         </section>
 
-        <!-- SLIDE 12: CLOSING (1.5 min + 5 min Q&A — TWO Large QR Codes) -->
+        <!-- SLIDE 12: CLOSING (LinkedIn QR + Try the demo QR pointing to Amplify demo URL) -->
         <section class="slide slide--cover" data-title="Shukriya, Lahore!" data-time="18:30–25:00">
             <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
             <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
@@ -727,7 +674,7 @@
                             <div class="cover-avatar" style="width:58px; height:58px;"><img src="mubasharghazi-pic-sessionize.png" alt="Mubashar Ghazi"></div>
                             <div class="cover-speaker">
                                 <div class="cover-speaker-name" style="font-size:23px;">Mubashar Ghazi</div>
-                                <div class="cover-speaker-role" style="font-size:16px;">Software Engineer | Cloud &amp; AI | AWS Certified Cloud Practitioner</div>
+                                <div class="cover-speaker-role" style="font-size:17px;">Software Engineer | Cloud &amp; AI | AWS Certified · Community Builder</div>
                             </div>
                         </div>
                     </div>
@@ -737,9 +684,9 @@
                             <div class="qr-label">LinkedIn QR</div>
                         </div>
                         <div class="qr-card">
-                            <a href="https://mubasharghazi.github.io/aws-cd-lahore26/" target="_blank" rel="noopener" style="text-decoration:none;">
-                                <img src="slides-qr.png" alt="QR code for Slides and Demo repo">
-                                <div class="qr-label">Slides + Demo</div>
+                            <a href="https://main.d17ldwx9ty0f3p.amplifyapp.com/" target="_blank" rel="noopener" style="text-decoration:none;">
+                                <img src="demo-qr.png" alt="QR code opening Lahore Builder Assistant demo">
+                                <div class="qr-label">Try the demo</div>
                             </a>
                         </div>
                     </div>
@@ -753,7 +700,7 @@
 <div class="click-zone click-zone--prev" id="zonePrev" aria-hidden="true"></div>
 <div class="click-zone click-zone--next" id="zoneNext" aria-hidden="true"></div>
 
-<nav class="deck-hud" id="deckHud" aria-label="Presentation controls">
+<nav class="deck-hud is-hidden" id="deckHud" aria-label="Presentation controls">
     <span class="hud-counter" id="slideCounter">01 / 12</span>
     <button class="hud-btn" id="btnPrev" type="button">←</button>
     <button class="hud-btn" id="btnNext" type="button">→</button>
@@ -763,23 +710,6 @@
 </nav>
 
 <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-
-<aside class="notes-drawer" id="notesDrawer">
-    <div class="notes-head">
-        <div style="display:flex; align-items:center; gap:12px;">
-            <span class="notes-pill" id="notesSlot">1 min (0:00–1:00)</span>
-            <span id="notesSlideTitle">Title</span>
-        </div>
-        <div style="display:flex; align-items:center; gap:10px;">
-            <span class="notes-timer" id="notesTimer">00:00</span>
-            <button class="notes-btn" id="timerToggle" type="button">Start</button>
-            <button class="notes-btn" id="timerReset" type="button">Reset</button>
-            <button class="notes-btn" id="notesClose" type="button">Close (N)</button>
-        </div>
-    </div>
-    <div class="notes-body" id="notesBody"></div>
-    <div class="notes-next" id="notesNext"></div>
-</aside>
 
 <section class="overview-overlay" id="overviewOverlay">
     <div style="display:flex; justify-content:space-between; align-items:center; font-family:var(--font-mono); color:#fff;">
@@ -791,13 +721,13 @@
 
 <script>
     /* ===========================================
-       SPEAKER NOTES — 20 MIN TALK + 5 MIN Q&A
-       Total: 1+1.5+2+1+1.5+2+4+1.5+1.5+1.5+1+1.5 (+5 Q&A) = 25 min
+       SPEAKER NOTES — OPENS IN SEPARATE WINDOW (N)
+       Never displayed on the audience screen.
        =========================================== */
     const SPEAKER_NOTES = [
         {
             slot: "1 min (0:00–1:00)",
-            text: "[1 min] Assalam-o-Alaikum Lahore! Mera naam Mubashar Ghazi hai — Software Engineer, Cloud & AI, AWS Certified Cloud Practitioner. Aaj Track 5 mein hum dekhenge ke ek AI web app ko safely live kaise deploy karte hain. Transition: Pehle asli problem samajhte hain."
+            text: "[1 min] Assalam-o-Alaikum Lahore! Mera naam Mubashar Ghazi hai — Software Engineer, Cloud & AI, AWS Certified · Community Builder. Aaj Track 5 mein hum dekhenge ke ek AI web app ko safely live kaise deploy karte hain. Transition: Pehle asli problem samajhte hain."
         },
         {
             slot: "1.5 min (1:00–2:30)",
@@ -805,11 +735,11 @@
         },
         {
             slot: "2 min (2:30–4:30)",
-            text: "[2 min] Right arrow / Space se ek-ek box highlight karo: User → AWS Amplify (frontend hosting) → API Gateway + Lambda (safe bridge, keys stay here) → Amazon Bedrock (AI answer).\n\nPro-audience depth (notes only): Mention auth / API key option on API Gateway, stage throttling limits, CloudWatch logs for debugging, graceful error handling on timeout, and strict CORS allow-list for the Amplify domain.\nTransition: Ab Kiro aur Amplify Gen 3 ka scene dekhte hain."
+            text: "[2 min] Right arrow / Space se ek-ek box highlight karo: User → AWS Amplify (frontend hosting) → API Gateway + Lambda (IAM role, no keys in code) → Amazon Bedrock (AI answer).\n\nPro-audience depth: auth / API key option on API Gateway, stage throttling limits, CloudWatch logs for debugging, graceful error handling on timeout, and strict CORS allow-list for the Amplify domain.\nTransition: Ab Kiro aur Amplify Gen 3 ka scene dekhte hain."
         },
         {
             slot: "1 min (4:30–5:30)",
-            text: "[1 min] Kiro spec-driven development: pehle spec likho, phir agent se build karwao. Vibe fast prototypes ke liye acha hai, spec reliable full-stack apps ke liye. Third card Amplify Gen 3 hai — AWS nayi apps ke liye Gen 3 recommend karta hai; Gen 1 maintenance mode mein hai aur 1 May 2027 ko end of life hai. General feature: Git connect karo to Amplify har push par redeploy karta hai (demo manual deploy tha). Transition: Ab dekhte hain AI jawab kahan se aata hai."
+            text: "[1 min] Kiro spec-driven development: pehle spec likho, phir agent se build karwao. Vibe fast prototypes ke liye acha hai, spec reliable full-stack apps ke liye. Third card Amplify Gen 3 hai — AWS nayi apps ke liye Gen 3 recommend karta hai; Gen 1 maintenance mode mein hai aur 1 May 2027 ko end of life hai. Transition: Ab dekhte hain AI jawab kahan se aata hai."
         },
         {
             slot: "1.5 min (5:30–7:00)",
@@ -817,39 +747,32 @@
         },
         {
             slot: "2 min (7:00–9:00)",
-            text: "[2 min] Wrong way (red): frontend se seedha Bedrock call — key browser code mein exposed hoti hai. Right way: Frontend → API Gateway → Lambda → Bedrock. Lambda ek IAM execution role use karta hai least-privilege Bedrock permission ke saath — code mein koi key nahi. Keys kabhi browser mein nahi! Transition: Ab live demo!"
+            text: "[2 min] Wrong way (red): frontend se seedha Bedrock call — key browser code mein exposed hoti hai. Right way: Frontend → API Gateway → Lambda → Bedrock. IAM role, no keys in code. Keys kabhi browser mein nahi! Transition: Ab live demo!"
         },
         {
             slot: "4 min (9:00–13:00)",
-            text: "[4 min] Lahore Builder Assistant live URL: https://main.d17ldwx9ty0f3p.amplifyapp.com. Audience QR scan kar ke khud bhi try kar sakti hai. 1–2 ideas test karo — jawab mein 3 launch steps, AWS services, aur 1 cost-safety tip (~12 seconds). Backup video ready hai agar Wi-Fi fail ho. Transition: App live hai — ab bill safe kaise rakhein?"
+            text: "[4 min] Lahore Builder Assistant live URL: https://main.d17ldwx9ty0f3p.amplifyapp.com/. Audience QR scan kar ke khud bhi try kar sakti hai. 1–2 ideas test karo (~12 seconds per live answer). Agar Wi-Fi issue ho to apna offline/recorded backup play karna. Transition: App live hai — ab bill safe kaise rakhein?"
         },
         {
             slot: "1.5 min (13:00–14:30)",
-            text: "[1.5 min] Pehle $1 AWS Budgets alarm set karo, small model use karo, aur honest baat yaad rakho: Alarm khabar deta hai, kharcha rokta nahi — rate limit bhi lagao. Kill switch: API Gateway throttle to 0 / disable the API stage. Transition: Ab weekend build plan ki photo le lo."
+            text: "[1.5 min] Pehle $1 AWS Budgets alarm set karo, small model use karo, aur honest baat yaad rakho: Alarm khabar deta hai, kharcha rokta nahi — rate limit bhi lagao. Kill switch: API Gateway throttle to 0 / disable the API stage. Transition: Ab weekend build plan dekhte hain."
         },
         {
             slot: "1.5 min (14:30–16:00)",
-            text: "[1.5 min] Photo-worthy checklist: 1) Frontend banao. 2) $1 budget alarm (Bedrock call se PEHLE!). 3) AWS Amplify par host karo. 4) API Gateway + Lambda lagao. 5) Amazon Bedrock call karo. 6) Link share karo. Transition: Wrap-up se pehle teen sabak."
+            text: "[1.5 min] Weekend build plan: 1) $1 budget alarm (sab se pehle!). 2) Simple frontend banao. 3) AWS Amplify par host karo. 4) API Gateway + Lambda lagao (IAM role, no keys in code). 5) Amazon Bedrock call karo. 6) Link share karo. Transition: Wrap-up se pehle teen sabak."
         },
         {
             slot: "1.5 min (16:00–17:30)",
-            text: "[1.5 min] Teen sabak: Keys backend mein (IAM role). Alarm live hone aur Bedrock call se pehle. Aur chhota start karo — ek full-stack feature, ek small model. Transition: Ab bari aap ki."
+            text: "[1.5 min] Teen sabak: IAM role, no keys in code. Alarm live hone aur Bedrock call se pehle. Aur chhota start karo — ek full-stack feature, ek small model. Transition: Ab bari aap ki."
         },
         {
             slot: "1 min (17:30–18:30)",
-            text: "[1 min] Week 1: Frontend Amplify par + $1 budget alarm set karo. Week 2: Bedrock connect karo + rate limit. Week 3–4: Doston ko link bhejo aur feedback se ek cheez improve karo. Transition: Shukriya Lahore!"
+            text: "[1 min] Week 1: $1 alarm pehle, phir frontend Amplify par. Week 2: Bedrock connect karo + rate limit. Week 3–4: Doston ko link bhejo aur feedback se ek cheez improve karo. Transition: Shukriya Lahore!"
         },
         {
             slot: "1.5 min + 5 min Q&A (18:30–25:00)",
-            text: "[1.5 min + 5 min Q&A buffer] Shukriya, Lahore! LinkedIn QR aur Slides + Demo QR dono screen par hain — scan kar lo. Ab sawal le lete hain!"
+            text: "[1.5 min + 5 min Q&A buffer] Shukriya, Lahore! LinkedIn QR aur Try the demo QR dono screen par hain — scan kar lo. Ab sawal le lete hain!"
         }
-    ];
-
-    const ARCH_STATUS = [
-        "Step 1/4: User writes an app idea in browser",
-        "Step 2/4: AWS Amplify hosts the frontend",
-        "Step 3/4: API Gateway + Lambda keep keys safe",
-        "Step 4/4: Amazon Bedrock returns the AI answer"
     ];
 
     class SlideDeck {
@@ -861,16 +784,16 @@
             this.counter = document.getElementById('slideCounter');
             this.progressFill = document.getElementById('progressFill');
             this.hud = document.getElementById('deckHud');
-            this.notesDrawer = document.getElementById('notesDrawer');
             this.overviewOverlay = document.getElementById('overviewOverlay');
 
             // Architecture keyboard-stepped state (Slide 3 -> index 2)
             this.archNodes = Array.from(document.querySelectorAll('[data-arch-step]'));
             this.archArrows = Array.from(document.querySelectorAll('[data-arch-arrow]'));
-            this.archStatusText = document.getElementById('archStatusText');
             this.archStep = 0;
 
-            this.elapsed = 0; this.timerInt = null; this.hudHideTimer = null;
+            // Separate Presenter Notes Popup Window
+            this.notesWin = null;
+            this.hudHideTimer = null;
 
             this.buildOverview();
             this.setupScale();
@@ -889,17 +812,25 @@
         }
 
         bindAutoHideHud() {
-            const show = () => {
+            const show = (e) => {
+                // In fullscreen presenting mode, show controls only near the bottom edge
+                if (document.fullscreenElement && e && e.type === 'mousemove') {
+                    if (e.clientY < window.innerHeight - 90) {
+                        this.hud.classList.add('is-hidden');
+                        return;
+                    }
+                }
                 this.hud.classList.remove('is-hidden');
                 clearTimeout(this.hudHideTimer);
                 this.hudHideTimer = setTimeout(() => {
                     this.hud.classList.add('is-hidden');
-                }, 3000);
+                }, 2000);
             };
-            ['mousemove', 'mousedown', 'touchstart', 'keydown'].forEach(ev =>
-                window.addEventListener(ev, show, { passive: true })
-            );
-            show();
+            window.addEventListener('mousemove', show, { passive: true });
+            window.addEventListener('touchstart', show, { passive: true });
+            document.addEventListener('fullscreenchange', () => {
+                if (document.fullscreenElement) this.hud.classList.add('is-hidden');
+            });
         }
 
         bindArchClicks() {
@@ -918,7 +849,6 @@
         }
 
         advance() {
-            // Keyboard build steps on Architecture slide (index 2)
             if (this.current === 2 && this.archStep < 3) {
                 this.archStep++;
                 this.applyArch(this.archStep);
@@ -928,7 +858,6 @@
         }
 
         retreat() {
-            // Step back through Architecture build steps first
             if (this.current === 2 && this.archStep > 0) {
                 this.archStep--;
                 this.applyArch(this.archStep);
@@ -943,7 +872,7 @@
         bind() {
             document.addEventListener('keydown', (e) => {
                 if (e.key === 'Escape' || e.key === 'g' || e.key === 'G') { e.preventDefault(); this.toggleOverview(); return; }
-                if (e.key === 'n' || e.key === 'N') { e.preventDefault(); this.toggleNotes(); return; }
+                if (e.key === 'n' || e.key === 'N') { e.preventDefault(); this.openNotesWindow(); return; }
                 if (e.key === 'f' || e.key === 'F') { e.preventDefault(); document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); return; }
                 if (this.overviewOverlay.classList.contains('open')) return;
                 if (['ArrowRight','ArrowDown',' ','PageDown'].includes(e.key)) { e.preventDefault(); this.advance(); }
@@ -955,13 +884,10 @@
             document.getElementById('btnNext').onclick = () => this.advance();
             document.getElementById('zonePrev').onclick = () => this.retreat();
             document.getElementById('zoneNext').onclick = () => this.advance();
-            document.getElementById('btnNotes').onclick = () => this.toggleNotes();
-            document.getElementById('notesClose').onclick = () => this.toggleNotes(false);
+            document.getElementById('btnNotes').onclick = () => this.openNotesWindow();
             document.getElementById('btnGrid').onclick = () => this.toggleOverview();
             document.getElementById('overviewClose').onclick = () => this.toggleOverview(false);
             document.getElementById('btnFull').onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.();
-            document.getElementById('timerToggle').onclick = () => this.toggleTimer();
-            document.getElementById('timerReset').onclick = () => { clearInterval(this.timerInt); this.timerInt = null; this.elapsed = 0; document.getElementById('timerToggle').textContent = 'Start'; this.renderTimer(); };
         }
 
         goTo(i, hash = true, archInitStep = 0) {
@@ -970,35 +896,75 @@
             this.counter.textContent = `${String(this.current + 1).padStart(2,'0')} / ${String(this.total).padStart(2,'0')}`;
             this.progressFill.style.width = `${((this.current + 1) / this.total) * 100}%`;
             if (hash) history.replaceState(null, '', `#${this.current + 1}`);
-            const note = SPEAKER_NOTES[this.current];
-            document.getElementById('notesSlot').textContent = note.slot;
-            document.getElementById('notesSlideTitle').textContent = this.slides[this.current].dataset.title;
-            document.getElementById('notesBody').textContent = note.text;
-            document.getElementById('notesNext').innerHTML = this.current < this.total - 1 ? `NEXT: <strong>${this.slides[this.current + 1].dataset.title}</strong>` : `<strong>End of talk — Q&amp;A buffer (5 min)</strong>`;
             document.querySelectorAll('.ov-card').forEach((c, idx) => c.classList.toggle('current', idx === this.current));
             if (this.current === 2) {
                 this.archStep = archInitStep;
                 this.applyArch(this.archStep);
             }
+            this.syncNotesWindow();
         }
 
         applyArch(s) {
             this.archNodes.forEach((n, i) => n.classList.toggle('is-active', i === s));
             this.archArrows.forEach((a, i) => a.classList.toggle('is-active', i === s - 1));
-            if (this.archStatusText) this.archStatusText.textContent = ARCH_STATUS[s];
         }
 
-        toggleNotes(force) { const open = typeof force === 'boolean' ? force : !this.notesDrawer.classList.contains('open'); this.notesDrawer.classList.toggle('open', open); document.getElementById('btnNotes').classList.toggle('active', open); }
+        openNotesWindow() {
+            if (!this.notesWin || this.notesWin.closed) {
+                this.notesWin = window.open('', 'aws-cd-presenter-notes', 'width=720,height=440,resizable=yes,scrollbars=yes');
+                if (!this.notesWin) return;
+                this.notesWin.document.write(`<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Presenter Notes — AWS CD Lahore 2026</title>
+<style>
+  body { margin:0; padding:24px; background:#161F2A; color:#fff; font-family:'Segoe UI',system-ui,sans-serif; }
+  .top { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #2C3A4B; padding-bottom:14px; margin-bottom:16px; font-family:Consolas,monospace; }
+  .pill { background:#FF9900; color:#161F2A; font-weight:700; padding:5px 12px; border-radius:4px; font-size:14px; }
+  .timer { font-size:24px; font-weight:700; }
+  .warn { color:#FBBF24; } .over { color:#F87171; }
+  button { background:#2C3A4B; color:#fff; border:none; padding:6px 12px; border-radius:4px; cursor:pointer; font-family:Consolas,monospace; font-weight:600; margin-left:6px; }
+  button:hover { background:#FF9900; color:#161F2A; }
+  h2 { font-size:20px; color:#FF9900; margin:0 0 12px 0; }
+  #noteText { font-size:19px; line-height:1.6; color:#E2E8F0; white-space:pre-line; }
+  #nextSlide { margin-top:20px; padding-top:12px; border-top:1px solid #2C3A4B; font-family:Consolas,monospace; font-size:14px; color:#9BAAB9; }
+</style></head><body>
+  <div class="top">
+    <span class="pill" id="slot"></span>
+    <div><span class="timer" id="timer">00:00</span><button id="tToggle">Start</button><button id="tReset">Reset</button></div>
+  </div>
+  <h2 id="title"></h2>
+  <div id="noteText"></div>
+  <div id="nextSlide"></div>
+  <script>
+    let sec = 0, iv = null;
+    const tEl = document.getElementById('timer');
+    const bTog = document.getElementById('tToggle');
+    function render(){ tEl.textContent = String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0'); tEl.className='timer'+(sec>=1500?' over':sec>=1200?' warn':''); }
+    bTog.onclick = ()=>{ if(iv){clearInterval(iv);iv=null;bTog.textContent='Start';}else{iv=setInterval(()=>{sec++;render();},1000);bTog.textContent='Pause';} };
+    document.getElementById('tReset').onclick = ()=>{ clearInterval(iv); iv=null; sec=0; bTog.textContent='Start'; render(); };
+  <\/script>
+</body></html>`);
+                this.notesWin.document.close();
+            } else {
+                this.notesWin.focus();
+            }
+            this.syncNotesWindow();
+        }
+
+        syncNotesWindow() {
+            if (!this.notesWin || this.notesWin.closed) return;
+            const d = this.notesWin.document;
+            const note = SPEAKER_NOTES[this.current];
+            const slotEl = d.getElementById('slot');
+            const titleEl = d.getElementById('title');
+            const bodyEl = d.getElementById('noteText');
+            const nextEl = d.getElementById('nextSlide');
+            if (slotEl) slotEl.textContent = note.slot;
+            if (titleEl) titleEl.textContent = `Slide ${this.current + 1} / ${this.total} — ${this.slides[this.current].dataset.title}`;
+            if (bodyEl) bodyEl.textContent = note.text;
+            if (nextEl) nextEl.textContent = this.current < this.total - 1 ? `NEXT: ${this.slides[this.current + 1].dataset.title}` : `End of talk — Q&A buffer (5 min)`;
+        }
+
         toggleOverview(force) { const open = typeof force === 'boolean' ? force : !this.overviewOverlay.classList.contains('open'); this.overviewOverlay.classList.toggle('open', open); document.getElementById('btnGrid').classList.toggle('active', open); }
-        toggleTimer() {
-            if (this.timerInt) { clearInterval(this.timerInt); this.timerInt = null; document.getElementById('timerToggle').textContent = 'Start'; }
-            else { this.timerInt = setInterval(() => { this.elapsed++; this.renderTimer(); }, 1000); document.getElementById('timerToggle').textContent = 'Pause'; }
-        }
-        renderTimer() {
-            const el = document.getElementById('notesTimer');
-            el.textContent = `${String(Math.floor(this.elapsed / 60)).padStart(2,'0')}:${String(this.elapsed % 60).padStart(2,'0')}`;
-            el.className = 'notes-timer' + (this.elapsed >= 1500 ? ' over' : this.elapsed >= 1200 ? ' warn' : '');
-        }
+
         buildOverview() {
             const g = document.getElementById('overviewGrid'); g.innerHTML = '';
             this.slides.forEach((sl, i) => {
