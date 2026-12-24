@@ -235,6 +235,18 @@
         .link-row { font-family: var(--font-mono); font-size: 25px; color: var(--white); text-decoration: none; display: inline-flex; gap: 16px; align-items: center; }
         .link-row span { color: var(--aws-orange); font-size: 16px; width: 112px; }
 
+        /* Slide 13: Demo Video Player */
+        .video-frame {
+            max-width: 1280px; width: 100%; margin: 12px auto 0 auto;
+            background: #101720; border-radius: 14px; overflow: hidden;
+            border: 2px solid rgba(255, 153, 0, 0.45);
+            aspect-ratio: 16 / 9; max-height: 620px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .video-frame video {
+            width: 100%; height: 100%; object-fit: contain; display: block; background: #000;
+        }
+
         /* Staggered Reveals */
         .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.45s var(--ease), transform 0.45s var(--ease); }
         .slide.visible .reveal { opacity: 1; transform: translateY(0); }
@@ -394,7 +406,7 @@
                 </div>
                 <div class="callout-bar reveal d5">&ldquo;Mere laptop par chal raha tha!&rdquo; &mdash; <span>Live link bhejo, phir khamoshi.</span></div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>02 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>02 / 13</span></div>
         </section>
 
         <!-- SLIDE 3: ARCHITECTURE (keyboard-stepped build, zero hint/step captions) -->
@@ -433,7 +445,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>03 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>03 / 13</span></div>
         </section>
 
         <!-- SLIDE 4: KIRO & AMPLIFY GEN 3 -->
@@ -465,7 +477,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>04 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>04 / 13</span></div>
         </section>
 
         <!-- SLIDE 5: AMAZON BEDROCK -->
@@ -496,7 +508,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>05 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>05 / 13</span></div>
         </section>
 
         <!-- SLIDE 6: SECURITY -->
@@ -523,7 +535,7 @@
                 </div>
                 <div class="callout-bar reveal d4">Ghar ki chaabi darwaze par nahi latkani — <span>IAM role, no keys in code.</span></div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>06 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>06 / 13</span></div>
         </section>
 
         <!-- SLIDE 7: LIVE DEMO (strictly clean: headline, clickable URL, QR, Scan label) -->
@@ -546,7 +558,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>07 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>07 / 13</span></div>
         </section>
 
         <!-- SLIDE 8: COST SAFETY -->
@@ -578,7 +590,7 @@
                 </div>
                 <div class="callout-bar reveal d5">Alarm khabar deta hai, kharcha rokta nahi — <span>rate limit bhi lagao.</span></div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>08 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>08 / 13</span></div>
         </section>
 
         <!-- SLIDE 9: YOUR WEEKEND BUILD PLAN (Alarm is Step 01) -->
@@ -600,7 +612,7 @@
                     <div class="check-row reveal d5"><span class="check-num">06</span><div><div class="check-t">Share your live link</div><div class="check-s">Collect real feedback</div></div></div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>09 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>09 / 13</span></div>
         </section>
 
         <!-- SLIDE 10: THREE LESSONS -->
@@ -619,7 +631,7 @@
                     <div class="lesson-row reveal d4"><span class="lesson-n">03</span><div><div class="lesson-t">Start small.</div><div class="lesson-p">One full-stack feature. One small model. Ship first.</div></div></div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>10 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>10 / 13</span></div>
         </section>
 
         <!-- SLIDE 11: START THIS WEEKEND (Alarm FIRST, then deploy) -->
@@ -650,7 +662,7 @@
                     </div>
                 </div>
             </div>
-            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>11 / 12</span></div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>11 / 13</span></div>
         </section>
 
         <!-- SLIDE 12: CLOSING (LinkedIn QR + Try the demo QR pointing to Amplify demo URL) -->
@@ -694,6 +706,23 @@
             </div>
         </section>
 
+        <!-- SLIDE 13: DEMO VIDEO -->
+        <section class="slide" data-title="Demo Recording" data-time="Fallback">
+            <svg class="hex-corner-tr" viewBox="0 0 600 600" aria-hidden="true"><use href="#clusterTR"/></svg>
+            <svg class="hex-corner-bl" viewBox="0 0 560 580" aria-hidden="true"><use href="#clusterBL"/></svg>
+            <div class="cd-header">
+                <div class="cd-lockup"><svg width="86" height="52" viewBox="0 0 100 62"><use href="#awsLogo"/></svg><span class="cd-lockup-word">COMMUNITY DAY</span></div>
+                <span class="cd-kicker">13 / DEMO VIDEO</span>
+            </div>
+            <div class="slide-body-wrap" style="align-items:center;">
+                <h2 class="slide-title reveal d1" style="text-align:center; max-width:100%; margin-bottom:10px;">Lahore Builder Assistant — Demo</h2>
+                <div class="video-frame reveal d2">
+                    <video id="demoVideo" controls playsinline preload="metadata" src="demo-backup.mp4"></video>
+                </div>
+            </div>
+            <div class="slide-footer"><span>Mubashar Ghazi · AWS Community Day Lahore</span><span>13 / 13</span></div>
+        </section>
+
     </main>
 </div>
 
@@ -701,7 +730,7 @@
 <div class="click-zone click-zone--next" id="zoneNext" aria-hidden="true"></div>
 
 <nav class="deck-hud is-hidden" id="deckHud" aria-label="Presentation controls">
-    <span class="hud-counter" id="slideCounter">01 / 12</span>
+    <span class="hud-counter" id="slideCounter">01 / 13</span>
     <button class="hud-btn" id="btnPrev" type="button">←</button>
     <button class="hud-btn" id="btnNext" type="button">→</button>
     <button class="hud-btn" id="btnNotes" type="button">Notes</button>
@@ -713,7 +742,7 @@
 
 <section class="overview-overlay" id="overviewOverlay">
     <div style="display:flex; justify-content:space-between; align-items:center; font-family:var(--font-mono); color:#fff;">
-        <h3 style="color:var(--aws-orange); font-size:20px;">AWS Community Day Lahore 2026 — 12 Slides</h3>
+        <h3 style="color:var(--aws-orange); font-size:20px;">AWS Community Day Lahore 2026 — 13 Slides</h3>
         <button class="notes-btn" id="overviewClose" type="button">Close (Esc / G)</button>
     </div>
     <div class="overview-grid" id="overviewGrid"></div>
@@ -772,6 +801,10 @@
         {
             slot: "1.5 min + 5 min Q&A (18:30–25:00)",
             text: "[1.5 min + 5 min Q&A buffer] Shukriya, Lahore! LinkedIn QR aur Try the demo QR dono screen par hain — scan kar lo. Ab sawal le lete hain!"
+        },
+        {
+            slot: "Demo Recording (Fallback)",
+            text: "Recorded 15-second walkthrough of Lahore Builder Assistant — use only if live internet fails during the demo."
         }
     ];
 
@@ -969,7 +1002,7 @@
             const g = document.getElementById('overviewGrid'); g.innerHTML = '';
             this.slides.forEach((sl, i) => {
                 const b = document.createElement('button'); b.type = 'button'; b.className = 'ov-card';
-                b.innerHTML = `<div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:12px;font-weight:700;color:var(--aws-orange);"><span>${String(i+1).padStart(2,'0')} / 12</span><span>${sl.dataset.time}</span></div><div style="font-size:17px;font-weight:700;">${sl.dataset.title}</div>`;
+                b.innerHTML = `<div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:12px;font-weight:700;color:var(--aws-orange);"><span>${String(i+1).padStart(2,'0')} / 13</span><span>${sl.dataset.time}</span></div><div style="font-size:17px;font-weight:700;">${sl.dataset.title}</div>`;
                 b.onclick = () => { this.goTo(i); this.toggleOverview(false); };
                 g.appendChild(b);
             });
